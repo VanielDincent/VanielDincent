@@ -11,7 +11,7 @@ Looking for new-grad software engineering and IT roles.
 
 ## Skills
 
-- **Languages:** TypeScript, JavaScript, Python, SQL, HTML, CSS
+- **Languages:** TypeScript, JavaScript, Python, SQL, HTML, CSS, Java, Linux, 
 - **Frameworks and data:** React Native, Expo, Node.js, Express, Supabase (PostgreSQL), SQL Server, SQLite
 - **Tools:** Git, Docker, VS Code, Playwright, pytest
 
